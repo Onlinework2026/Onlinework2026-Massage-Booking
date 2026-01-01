@@ -1,0 +1,5 @@
+{
+  "name": "ZenFlow Massage Booking",
+  "description": "A professional appointment booking system for massage clinics and training centers, featuring a multi-step booking flow, admin dashboard, and simulated WhatsApp integration.",
+  "requestFramePermissions": []
+}
